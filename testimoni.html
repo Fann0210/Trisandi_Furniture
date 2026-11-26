@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimoni &amp; Pengiriman | Trisandi Furniture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="favicon.png"/><link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="testimoni">
+    <a class="skip" href="#main">Lewati ke konten</a>
+<div id="siteHeader"></div>
+<main id="main">
+
+    <section class="page-banner">
+      <div class="container">
+        <span class="tag">Bukti Pengerjaan</span>
+        <h1>Testimoni Klien, Pengiriman &amp; Panduan</h1>
+        <p>
+          Lihat dokumentasi testimoni pelanggan, pengiriman &amp; pemasangan,
+          serta tips singkat sebelum memesan.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sec-top">
+          <h2>Galeri Testimoni &amp; Pengiriman</h2>
+          <div class="tabs" id="testiTabs">
+            <button type="button" class="tab-btn active" data-tfilter="all">
+              Semua
+            </button>
+            <button type="button" class="tab-btn" data-tfilter="testimoni">
+              Testimoni Klien
+            </button>
+            <button type="button" class="tab-btn" data-tfilter="pengiriman">
+              Pengiriman &amp; Instalasi
+            </button>
+          </div>
+        </div>
+        <div class="grid-3" id="testiGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="sec-top">
+          <div>
+            <span class="tag">Panduan Singkat</span>
+            <h2>Tips Sebelum Memesan Furniture Custom</h2>
+          </div>
+        </div>
+        <div class="grid-3" id="tipsGrid"></div>
+      </div>
+    </section>
+
+    </main>
+<div class="modal" id="testiModal"><div class="modal-bg" id="testiModalBg"></div><div role="dialog" aria-modal="true" class="modal-box"><button type="button" class="modal-close" id="testiModalClose" aria-label="Tutup">&times;</button><div id="testiModalBody"></div></div></div>
+<div id="siteFooter"></div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script><script src="gl3d.js"></script>
+  </body>
+</html>

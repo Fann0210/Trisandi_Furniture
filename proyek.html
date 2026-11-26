@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyek &amp; Inspirasi Desain | Trisandi Furniture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="favicon.png"/><link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="proyek">
+    <a class="skip" href="#main">Lewati ke konten</a>
+<div id="siteHeader"></div>
+<main id="main">
+
+    <section class="page-banner">
+      <div class="container">
+        <span class="tag">Portofolio Pengerjaan</span>
+        <h1>Katalog Proyek Custom &amp; Inspirasi Ruang</h1>
+        <p>
+          Cari atau filter hasil pengerjaan berdasarkan kategori, bahan, atau
+          kota.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input
+            type="text"
+            id="proyekSearch"
+            placeholder="Cari model, bahan HPL, atau kota (misal: Kitchen Set, Bandung)..."
+          />
+          <select id="proyekCategory">
+            <option value="all">Semua Kategori</option>
+            <option value="kitchen">Kitchen Set &amp; Mini Bar</option>
+            <option value="backdrop">Backdrop TV &amp; Wallboard</option>
+            <option value="wardrobe">Wardrobe &amp; Kamar</option>
+            <option value="komersial">Kantor &amp; Resepsionis</option>
+          </select>
+          <button type="button" class="btn btn-primary btn-sm" id="proyekReset">
+            Reset
+          </button>
+        </div>
+
+        <div class="grid-3" id="proyekGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="sec-top">
+          <div>
+            <span class="tag">Lookbook</span>
+            <h2>Inspirasi Paduan Material &amp; Warna</h2>
+          </div>
+        </div>
+        <div class="grid-3" id="lookbookGrid"></div>
+      </div>
+    </section>
+
+    <div class="modal" id="detailModal" aria-hidden="true">
+      <div class="modal-bg" id="modalBg"></div>
+      <div role="dialog" aria-modal="true" class="modal-box">
+        <button
+          type="button"
+          class="modal-close"
+          id="modalClose"
+          aria-label="Tutup"
+        >
+          &times;
+        </button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    </main>
+<div id="siteFooter"></div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script><script src="gl3d.js"></script>
+  </body>
+</html>
